@@ -1,0 +1,107 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  background: hsl(218, 23%, 16%);
+  box-sizing: border-box;
+}
+
+.advice-card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  width: 540px;
+  min-height: 332px;
+  box-sizing: border-box;
+  margin-bottom: 32px;
+  padding: 48px 48px 72px;
+  background: hsl(217, 19%, 24%);
+  border-radius: 15px;
+  box-shadow: 30px 50px 80px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.advice-card h1 {
+  margin: 0 0 24px;
+  color: hsl(150, 100%, 66%);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.advice-card p {
+  margin: 0 0 40px;
+  color: hsl(193, 38%, 86%);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.divider {
+  display: flex;
+  width: 100%;
+  margin-top: auto;
+}
+
+.divider img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dice-button {
+  position: absolute;
+  left: 50%;
+  bottom: -32px;
+  display: grid;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 50%;
+  background: hsl(150, 100%, 66%);
+  cursor: pointer;
+  transition: box-shadow 180ms ease, opacity 180ms ease;
+}
+
+.dice-button:hover,
+.dice-button:focus-visible {
+  box-shadow: 0 0 36px hsl(150, 100%, 66%);
+}
+
+.dice-button:focus-visible {
+  outline: 3px solid hsl(193, 38%, 86%);
+  outline-offset: 4px;
+}
+
+.dice-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 24px 16px;
+  }
+
+  .advice-card {
+    width: 343px;
+    min-height: 315px;
+    padding: 40px 24px 64px;
+  }
+
+  .advice-card h1 {
+    font-size: 11px;
+  }
+
+  .advice-card blockquote {
+    margin-bottom: 24px;
+    font-size: 24px;
+  }
+}
